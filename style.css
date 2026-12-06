@@ -9,7 +9,17 @@ body {
 h1 {
     font-size: 42px;
 }
-
+h2 {
+     font-size: 18px;
+     font-family: Verdana, sans-serif;
+}
+.image-row {
+    display: flex;
+    gap: 15px;
+}
+img {
+    width: 340px;
+    height:auto
 p {
     font-size: 17px;
     font-style: normal;
